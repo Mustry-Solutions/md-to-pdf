@@ -1,0 +1,17 @@
+{
+  "name": "mdpdf",
+  "version": "1.0.0",
+  "description": "Markdown to PDF converter with Mustry branding",
+  "main": "pdf.js",
+  "bin": {
+    "pdf": "./pdf.js"
+  },
+  "scripts": {
+    "pdf": "node pdf.js"
+  },
+  "dependencies": {
+    "md-to-pdf": "^5.2.4"
+  },
+  "author": "Mustry Solutions",
+  "license": "MIT"
+}
